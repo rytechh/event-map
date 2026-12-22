@@ -24,6 +24,9 @@ jobs:
           java-version: "21"
           cache: maven
 
+      - name: Permitir execução do Maven Wrapper
+        run: chmod +x mvnw
+
       - name: Validar sintaxe e compilação
         run: ./mvnw --batch-mode --no-transfer-progress -DskipTests compile
 
