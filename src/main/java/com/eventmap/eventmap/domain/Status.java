@@ -1,4 +1,4 @@
-package com.eventmap.eventmap.model.usuario;
+package com.eventmap.eventmap.domain;
 
 public enum Status {
     ATIVO,

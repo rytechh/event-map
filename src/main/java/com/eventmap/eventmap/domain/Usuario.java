@@ -1,4 +1,4 @@
-package com.eventmap.eventmap.model.usuario;
+package com.eventmap.eventmap.domain;
 
 import jakarta.persistence.*;
 
